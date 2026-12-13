@@ -8,7 +8,6 @@ Repositorio con las prácticas realizadas para la asignatura **Sistemas Intelige
 Sistemas-Inteligentes-main/
 ├── Practica 1/          # CSP: resolución de crucigramas
 │   ├── P1Plantilla/      # Plantilla base del ejercicio
-│   ├── marina/           # Entrega/variante de una compañera de prácticas
 │   ├── enunciadoP1.pdf   # Enunciado de la práctica
 │   └── Practica1Julio.pdf
 └── Practica 2/          # Aprendizaje automático: Adaboost sobre MNIST
