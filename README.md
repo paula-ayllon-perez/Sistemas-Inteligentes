@@ -8,8 +8,6 @@ Repositorio con las prácticas realizadas para la asignatura **Sistemas Intelige
 Sistemas-Inteligentes-main/
 ├── Practica 1/          # CSP: resolución de crucigramas
 │   ├── P1Plantilla/      # Plantilla base del ejercicio
-│   ├── enunciadoP1.pdf   # Enunciado de la práctica
-│   └── Practica1Julio.pdf
 └── Practica 2/          # Aprendizaje automático: Adaboost sobre MNIST
     ├── practica2.py
     ├── prac2.py / Paula_Ayllon_Perez.py / Portatil.py
@@ -29,7 +27,7 @@ Implementación de un **crucigrama como Problema de Satisfacción de Restriccion
 - **`AC3.py`**: implementa el algoritmo de consistencia de arcos **AC-3**.
 - **`main.py`**: interfaz gráfica (pygame + tkinter) con botones para ejecutar FC, AC3 y resetear el tablero.
 
-La carpeta `marina/` contiene una versión/entrega paralela del mismo ejercicio.
+
 
 ##  Práctica 2 — Adaboost sobre el dataset MNIST
 
@@ -41,7 +39,6 @@ Implementación desde cero del algoritmo **Adaboost** (boosting de clasificadore
 - **`experimenta_T_A()`**: experimentos variando el número de clasificadores débiles (T) para estudiar precisión vs. tiempo de entrenamiento, con gráficas (`matplotlib`).
 - Uso de `tensorflow.keras` únicamente para cargar el dataset MNIST.
 
-Existen varias variantes del ejercicio de distintos compañeros (`prac2.py`, `Paula_Ayllon_Perez.py`, `Portatil.py`, `Logs de lo que voy cambiando.py`, etc.), además del enunciado y transparencias de la práctica en PDF.
 
 ##  Tecnologías utilizadas
 
